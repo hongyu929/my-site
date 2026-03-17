@@ -1,0 +1,16 @@
+﻿project:
+  type: website
+  title: "My Personal Site"
+
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    standalone: true
+    embed-resources: true
